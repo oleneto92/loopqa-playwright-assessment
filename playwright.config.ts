@@ -27,9 +27,9 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     baseURL: 'https://create-asana-like-pr-39y5.bolt.host',
-
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: 'on-first-retry',
+     /* Keep screenshot and trace only for failed tests. */
+    screenshot: 'only-on-failure',
+    trace: 'retain-on-failure',
   },
 
   /* Configure projects for major browsers */
